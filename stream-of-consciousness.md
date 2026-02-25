@@ -28,3 +28,9 @@ Naturally, I would push after each two commits to raise a pr, but lets experimen
 Now I have checkout the PR2 branch and will add two commits here also. Nothing much to do here. just created a pr2.txt file and commited with two different message. Now I will checkout main and update this file again to keep it as natural as possible with the flow. 
 
 But I am facing one issue, I thought, I would just write this file along with every other branch then just checkout and as this file is locally edited, it will be in the new branch. But realize thats how it is not working. I can use stash also. But right now, I am just writing as I am going, and then copy them and paste them to main and then commit from here. 
+
+
+#### PR branch 3:
+Now I am one pr3 branch. one thing I am not sure, as I am not pushing anything remote till now, I am not sure will the commit history stays alrgith or I will messed it up at the end. Lets see. Lets just complete task 1 first.
+
+I am done with the third branch also. now need to checkout main and update this file also. Then I will start second task. 
