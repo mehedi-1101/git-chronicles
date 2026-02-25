@@ -22,3 +22,9 @@ I thought adding headline like this commit by commit would help to maintain the 
 So far I just commited 2 files in main. Now as for `Task 1`, I need to `three` cascade PR with  minimum `two` commits each. I have just checkout new branch named pr1. I have done my first commit on pr1 branch. But got a little bit confused about one thing. Should I push to remote after each commit? or should I complete  till task 2 first then everyting push to remote? 
 
 Naturally, I would push after each two commits to raise a pr, but lets experiments, I will push after complete everything. Afaik, git stores everything by commit. 
+
+
+#### PR branch 2:
+Now I have checkout the PR2 branch and will add two commits here also. Nothing much to do here. just created a pr2.txt file and commited with two different message. Now I will checkout main and update this file again to keep it as natural as possible with the flow. 
+
+But I am facing one issue, I thought, I would just write this file along with every other branch then just checkout and as this file is locally edited, it will be in the new branch. But realize thats how it is not working. I can use stash also. But right now, I am just writing as I am going, and then copy them and paste them to main and then commit from here. 
