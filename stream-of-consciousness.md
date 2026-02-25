@@ -47,3 +47,6 @@ I totally misunderstood the task. I started the task after just reading task 1 a
 Sooooooooo, what can I do now, lets see! 
 lets got to banch by branch and create more commits to them. 
 
+I have just completed all the 18 commits throughout the three branch. Added minimla line and same type commit message to each. Now we can move forward to task 2.
+
+
