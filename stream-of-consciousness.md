@@ -60,3 +60,21 @@ I did run interactive rebase for the pr1 branch. It felts good actually. Changed
 
 Now, what I learn/see is pr2 which was branch off form pr1 , it has history conflict now? I am not sure if I am thinking correctly or not, but it seems like pr2 is currently based on the old pr1 and i need to update it to the new pr1 by simply rebasing it? Lets do that. will see what happen next. its not the end of the world. 
 
+
+So, theres a lot... So, as pr2 has 6 commits too, i tried to rebase and squash that into 3. then got conflict. then i saw extra two commits were added there. so i drop them and pick+squash other. below is the lines: 
+
+```bash
+drop 920fa4b # added pr1.txt file for the sake of this commit :3
+drop 9c94622 # updated the pr1.txt file with a new line for a new uniqe commit
+pick ddeed68 # added pr2.txt with three line as first commit
+squash 955fbee # updated pr2.txt with new lines for the unique second commit
+pick 8bf70ec # third commit on pr2 branch
+squash 10facd4 # fourth commit on pr2
+pick 214f82c # fifth commit on pr2
+squash f2c5289 # sixth commit on pr2. completed pr2 with 6 commits
+
+```
+
+Kinda feeling good that I am able to write a md file with some extent! Whatever, I drop two commits that were form old pr1. And I squash other 6 commits into 3. Interactive rebase it good - it also lets you edit any commit message if necessary when squashing. 
+
+But But, some unwanted thing happend. IDK how or why. I need to find that out. pr2 got rebased onto main instead of pr1. I need to fix this now. But idk how, lets explore and come back here after fixing. 
