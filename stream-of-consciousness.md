@@ -133,3 +133,5 @@ One thing, I forget to mention, For pr2, I faced an issue that it got rebased on
 Another thing, Should i push everything to remote now or should I continue to complete task 3? I am leaning towards to pushing first actually. But lets just do the opposite. complete the task 3 first then push everything at once. Its just an experiments. As my old habbit is pushing after every commit. 
 
 So for task 3, i planned to create a new branch for reflog practice. Because I dont wanna mess up the existing three branch. lets start that. 
+
+That was a loads of works actually. I have completed the task 3. As i maintained another documentaion for task 3, I am writing in short here. I just delete a branch. a commits, then restore them using their head. Keeping track of heads is very crucial for this actually. I have added detailed reflog journey inside that file. S0, keeping it short, SO far task 3 is complete
