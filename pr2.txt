@@ -1,0 +1,17 @@
+This is another txt file to create the second pr for second branch. 
+I have used command  git checkout -b feature/pr2 while I was in pr1 branch.
+This creates the cascade pr2 on top of pr1. 
+
+Now, for the second commit, I am adding this new lines. This will complete pr2 branch
+
+
+third commit on pr2 branch. need 6 total here too.
+
+
+fourth commit on pr2. halfway done.
+
+
+fifth commit on pr2. almost there.
+
+
+sixth and final commit on pr2. done with pr2 branch.
