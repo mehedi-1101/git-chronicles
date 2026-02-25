@@ -14,3 +14,11 @@ Now, I have created the main branch and added task.txt in local with the descrip
 And for this conciousness file, I will now commit it to the main. Then switching the brances, I will checkout main and update this file after each subtask or something worth commit will be added. I mean the flow will be **-> cheout other barnch - do something - keep writing the stream file as I go - then commit the task - checkout main - update the stream file - commit - switch again to other branch.**  
 
 now first commiting the sream file and task.txt(this one is for me to keep task file here)
+
+
+#### Task 1: PR branch 1
+I thought adding headline like this commit by commit would help to maintain the flow fo this file. 
+
+So far I just commited 2 files in main. Now as for `Task 1`, I need to `three` cascade PR with  minimum `two` commits each. I have just checkout new branch named pr1. I have done my first commit on pr1 branch. But got a little bit confused about one thing. Should I push to remote after each commit? or should I complete  till task 2 first then everyting push to remote? 
+
+Naturally, I would push after each two commits to raise a pr, but lets experiments, I will push after complete everything. Afaik, git stores everything by commit. 
