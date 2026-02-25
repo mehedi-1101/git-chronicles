@@ -82,3 +82,47 @@ But But, some unwanted thing happend. IDK how or why. I need to find that out. p
 
 Ohho! That was kinda easy. I explored and search for the fix actually. All I needed was just switching the pr2 branch 
 and run the command `git rebase --onto feature/pr1 main`. what is does is , it takes pr2's commit and replays them on top of pr1 instead of main. woah. cool. it got fix by that one command. I need to futher explore this command later on. 
+
+
+
+**Now, Task 2(3)**, I need to fix the pr3 history. 
+
+I will run interacvie rebase and fix that again.  It felt hasslefree this time actually. I run interacive rebase then saw the commits. total four commits were there from pr1 & pr2. i drop them and squashed them. 
+
+```bash
+drop 920fa4b # added pr1.txt file for the sake of this commit :3
+drop 9c94622 # updated the pr1.txt file with a new line for a new uniqe commit
+drop ddeed68 # added pr2.txt with three line as first commit
+drop 955fbee # updated pr2.txt with new lines for the unique second commit
+pick 976a1d4 # adding pr3.txt for thrid branch
+squash 3e88059 # update newlines for second commit of thrid branch.
+pick 8931787 # third commit on pr3 branch
+squash 6524bd3 # fourth commit on pr3
+pick fccc606 # fifth commit on pr3
+squash d92f1ab # sixth commit on pr3. completed pr3 with 6 commits. task 1 done
+```
+
+Ohho, I might not need to use squash for this branch. Because We were just supposed to fix the history of this branch. not reducing the commits. but its okay ig. what can go wrong. Also commits graphs now looks kinda what I expected and its good. 
+
+```bash
+ git log --oneline --graph
+
+* d83f7f3 (HEAD -> feature/pr3) fifth + sixth commit on pr3 after rebase.
+* c4091db third and fourth commit(squashed) on pr3 branch
+* 2bed375 adding pr3.txt for thrid branch later added newlines.
+* 7dbc091 (feature/pr2) fifth and sixth commit on pr2. now squased into total three.
+* 91a7dc0 third & fourth commit on pr2 branch
+* 01128ef added pr2.txt with three line then updated it with 2nd commit.
+* 18748ac (feature/pr1) fifth commit on pr1 branch
+* b894990 adding third and fourth commit combined by squashing to pr1
+* eea47d7 added pr1.txt file for the sake of this commit :3
+* 4d1bbcb added 4 more commits to each branch for task 1 completion
+* b5bce7f task2 got delayed because of misinterpretaion of task 1
+* a501adc update stream file after completing task1.
+* 712b399 done with pr2 branch with some confusion
+* 72549ff stream: completed pr1 branch with 2 commits
+* 0b29c9e (origin/main, origin/HEAD) added two files. stream file and task file
+* 517224e Initial commit
+```
+
+So, I think I am done with task 2 now. Lets go ahead for task 3 after commiting this. I also should push everything remote by now. 
