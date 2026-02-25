@@ -126,3 +126,10 @@ Ohho, I might not need to use squash for this branch. Because We were just suppo
 ```
 
 So, I think I am done with task 2 now. Lets go ahead for task 3 after commiting this. I also should push everything remote by now. 
+
+
+One thing, I forget to mention, For pr2, I faced an issue that it got rebased on main. Now I understand, It actually depends on the commands. for pr3 I ran, `git rebase -i feature/pr2` - so it got rebased on pr2. I blindly ran main on pr2 commands. Thats why it happend. 
+
+Another thing, Should i push everything to remote now or should I continue to complete task 3? I am leaning towards to pushing first actually. But lets just do the opposite. complete the task 3 first then push everything at once. Its just an experiments. As my old habbit is pushing after every commit. 
+
+So for task 3, i planned to create a new branch for reflog practice. Because I dont wanna mess up the existing three branch. lets start that. 
