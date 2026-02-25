@@ -50,3 +50,13 @@ lets got to banch by branch and create more commits to them.
 I have just completed all the 18 commits throughout the three branch. Added minimla line and same type commit message to each. Now we can move forward to task 2.
 
 
+#### Taks 2 continue:
+
+Now for task 2, I need to modify my commits. Need to go pr1 and then consolidate my `six` commits into `three`. then need to go pr2 and do the same but task says lastly fix my pr3 history. this part is not clear to me. which history needs to be fix? Lets explore! I mean lets do the first two. 
+
+for this one, I need to run interactive rebase ig. I will follow what **Abir** Bhai taught me today about interactive rebase. `git rebase -i main` and then chooose which commit want to keep. Lets do this by switching the branch. 
+
+I did run interactive rebase for the pr1 branch. It felts good actually. Changed one commit messge while squashing, kept rest of them as it was. also before squashing, I use `pick` and `squash` to choose which one to keep and which one to merger. I choose squash for 2,4,6. PR1 has now total 3 commit. 
+
+Now, what I learn/see is pr2 which was branch off form pr1 , it has history conflict now? I am not sure if I am thinking correctly or not, but it seems like pr2 is currently based on the old pr1 and i need to update it to the new pr1 by simply rebasing it? Lets do that. will see what happen next. its not the end of the world. 
+
