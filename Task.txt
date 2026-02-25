@@ -1,0 +1,50 @@
+﻿Deadline: 25 Feb, 2026
+
+Task 1: (Git rebase)
+
+
+Create cascade PRs (minimum of three) (for example, three PRs with branch 1->branch 2->branch 3), including at least six unique commits. Next, Task2
+
+
+Note: Before you begin your next task, ensure that you have practiced and understand the terms git rebase, reset, revert, and git cherry-pick.
+
+
+Task 2: (Git rebase)
+
+
+After completing Task 1, your next steps are as follows:
+1. Navigate to your PR1 branch and consolidate your six commits into three.
+2. Proceed to PR2 and create three commits from it.
+3. Lastly, fix your PR3 history.
+
+
+Task 3: (Git reflog)
+* restore a deleted branch
+* create a branch from the old deleted commits
+* delete some commits, restore them, and create a new branch out of it.
+
+
+Note: you need to submit this in a pull request with a proper commit describing how you did it with your reflog history (you can use .md or .text file) (Do let the AI or Agent do this task) 
+
+
+
+
+Task: stream of consciousness.
+
+
+In this file, please write all your problems and all your answers as a "stream of consciousness." This means the following rules:
+1. Don’t delete anything.
+2. Don’t correct anything.
+3. Never go backward to retouch anything.
+4. Write as thoughts come.
+5. No copy/pasting allowed (only exception: URLs)
+6. Rule 5. implies no chatbot for this exercise. This is your own stream of consciousness.
+
+
+NOTE: If possible, keep this work in a Git repository.
+Whenever you run into a problem and later figure out the answer, make a commit that captures:
+* what the problem was or the task
+* how you find the solution or what you actually do
+
+
+Also, never delete anything from the file — let it keep growing over time.

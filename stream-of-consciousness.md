@@ -1,0 +1,16 @@
+### STREAM OF CONSCIOUSNESS - GIT CHRONICLES
+
+This file tracks my journey completing the task and learning Git rebase, reflog, with advanced Git operations.
+
+Rules to follow: Never delete, never edit previous entries, write as thoughts come.
+
+---
+
+My first thought was what to name the git repo. As I learned rebase and reflog kinda similar to time travel, its basically gives you the power of undo your own mistake from past. It is also relevant with keeping history intact. I choose chronicles, as it basically represent the record of anything historic and also it is relevan with terms like  `sequential account of events across timelines`. I am hoping I will also enhanced my md file writing skill through this, as I am writing this witough the help of any AI. 
+
+
+Now, I have created the main branch and added task.txt in local with the description of the task. and analyzed it througly withe an AI just to understand and explore all the options.I have go through the provided slide of advance git. And also generated a git guide file that contains the commands and description(lcoal only file - I will use stash before commit for the local only files). 
+
+And for this conciousness file, I will now commit it to the main. Then switching the brances, I will checkout main and update this file after each subtask or something worth commit will be added. I mean the flow will be **-> cheout other barnch - do something - keep writing the stream file as I go - then commit the task - checkout main - update the stream file - commit - switch again to other branch.**  
+
+now first commiting the sream file and task.txt(this one is for me to keep task file here)
