@@ -78,3 +78,7 @@ squash f2c5289 # sixth commit on pr2. completed pr2 with 6 commits
 Kinda feeling good that I am able to write a md file with some extent! Whatever, I drop two commits that were form old pr1. And I squash other 6 commits into 3. Interactive rebase it good - it also lets you edit any commit message if necessary when squashing. 
 
 But But, some unwanted thing happend. IDK how or why. I need to find that out. pr2 got rebased onto main instead of pr1. I need to fix this now. But idk how, lets explore and come back here after fixing. 
+
+
+Ohho! That was kinda easy. I explored and search for the fix actually. All I needed was just switching the pr2 branch 
+and run the command `git rebase --onto feature/pr1 main`. what is does is , it takes pr2's commit and replays them on top of pr1 instead of main. woah. cool. it got fix by that one command. I need to futher explore this command later on. 
