@@ -34,3 +34,16 @@ But I am facing one issue, I thought, I would just write this file along with ev
 Now I am one pr3 branch. one thing I am not sure, as I am not pushing anything remote till now, I am not sure will the commit history stays alrgith or I will messed it up at the end. Lets see. Lets just complete task 1 first.
 
 I am done with the third branch also. now need to checkout main and update this file also. Then I will start second task. 
+
+
+## TASK 2: Git rebase
+
+Now I will continue on task 2. I need to navigate my pr1 branch and consolidate my six commits into three. but wait, My pr1 branch will have just 3 commit ig? including the main one? or idk. I am not sure about this. where can i find six commit here. 
+
+## Damnn!
+
+I totally misunderstood the task. I started the task after just reading task 1 and totally forgot about earlier session conversation also . Thats why I should always start task on time. Anyway, I did a mistake , I only create 2 commit per branch, but it needs `six` unique commits per branch. so in total 18 commits with three cascading branch. Though the written task was confusing actually, It seems like I just need to have 6 total commits, untill I go to task 2.  
+
+Sooooooooo, what can I do now, lets see! 
+lets got to banch by branch and create more commits to them. 
+
